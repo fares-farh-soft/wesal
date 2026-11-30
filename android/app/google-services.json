@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1064884534636",
+    "project_id": "wesal-a3a65",
+    "storage_bucket": "wesal-a3a65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064884534636:android:48fe295e53e3c15f020749",
+        "android_client_info": {
+          "package_name": "com.example.wesal_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChqljNczMIe3KTkncB3RefTUBoTtcwlEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
